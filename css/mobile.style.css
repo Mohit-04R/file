@@ -1,0 +1,784 @@
+@media only screen and (max-width: 767px) {
+
+
+    .header {
+        display: none;
+    }
+
+    .section-1 p {
+        font-size: 25px;
+    }
+
+    .section-1 h1 {
+        font-size: 55px;
+    }
+
+    .slick-nexts {
+        right: 89px;
+    }
+
+    .slick-prevs, .slick-nexts {
+        top: 82%;
+        font-size: 70px;
+    }
+    
+    .slick-prevs {
+        left: 68px;
+    }
+
+    .item {
+        height: 448px;
+        
+    }
+
+    /* 2nd row */
+
+    .smarter {
+        display: grid;
+    }
+
+    .cs_date_items {
+        display: grid;
+    }
+
+    /* section-3 */
+
+    .sub h2 {
+        font-size: 44px;
+    }
+
+    /* 4th row */
+
+
+    .slide-1 {
+        display: grid;
+    }
+
+    .slide h2 {
+        font-size: 46px;
+    }
+
+    .stan {
+        display: grid;
+    }
+
+    .button-4 {
+        padding-left: 278px;
+        margin-top: -176px;
+    }
+
+    /* 5th row */
+
+    .star-1 h2 {
+        font-size: 71px;
+        font-family: auto;
+       
+    }
+
+    .star-1 {
+        top: 245px;
+    }
+
+    .star-2 {
+        top: 146px;
+    }
+
+    .star-2 i {
+        font-size: 28px;
+        border: 5px solid;
+        padding: 12px 16px;
+    }
+
+    iframe {
+        top: 475px;
+        left: 30%;
+    
+    }
+
+    /* 6th row */
+
+    .store h2 {
+        font-size: 46px;
+        font-family: math;
+    }
+
+    .stard {
+        display: grid;
+    }
+
+    .tuewa img {
+        width: 272px;
+    }
+
+    .tuewa:after {
+        left: 16px;
+        right: 106px;
+        bottom: 16px;
+        top: 16px;
+    }
+
+    .twins img {
+        width: 389px;
+        height: 396px;
+        bottom: 291px;
+        left: -9px;
+    }
+
+    .twins:after {
+        left: 90px;
+        right: 30px;
+        top: -271px;
+        bottom: 78%;
+    }
+
+    .fastg h2 {
+        font-size: 48px;
+    }
+
+    .dora {
+        display: grid;
+    }
+
+    .row-2 {
+        left: 0;
+        margin-top: -239px;
+        margin-bottom: 292px;
+    }
+    
+    /* 7th row */
+
+    .tahg h2 {
+        font-size: 47px;
+    }
+
+    .section-12 {
+        display: grid;
+    }
+    ul.img-list {
+        display: grid;
+    }
+
+    .standup img {
+        height: 100%;
+    }
+
+    .come-1 img {
+        width: 391px;
+        height: 413px;
+    }
+
+    .tarm-2 img {
+        width: 400px;
+    }
+
+    .cs_form_items span.defeat {
+        margin-left: 118px;
+    }
+
+    .childern_items {
+        gap: 18px;
+    }
+
+    .wrap {
+        padding-left: 174px;
+    }
+
+    /* 8th row */
+
+
+    .section-14 {
+        margin-top: 24px;
+    }
+
+    .java h2 {
+        font-size: 33px;
+        
+    }
+
+    .ford-1 {
+        display: grid;
+    }
+
+    .stands h2 {
+        font-size: 39px;
+    }
+
+    form.marker {
+        padding-right: 145px;
+    }
+
+    form.marker span {
+        width: 39%;
+        padding: 19px 0px;
+    }
+
+    /* 9th row */
+
+    .fifa {
+        display: grid;
+    }
+
+    a, a:link, a, a:link, a:visited {
+        display: inline;
+    }
+
+    .nawe {
+        width: 100%;
+    }
+
+    .second-row {
+        width: 100%;
+        margin-top: 35px;
+    }
+
+    .filter {
+        width: 100%;
+        padding: 0 0px;
+        margin-top: 32px;
+    }
+
+    .Map-location {
+        width: 100%;
+        margin-top: 32px;
+    }
+
+    span i {
+        padding-left: 4px;
+        position: absolute;
+    }
+
+    /* About us */
+
+    .page-2 ul {
+        display: none;
+
+    }
+
+    .tarm-3 {
+        display: grid;
+    }
+
+    .sea-1 h3 {
+        display: none;
+    }
+
+    a, a:link, a, a:link, a:visited {
+      
+        display: none;
+    }
+
+    .side-1 {
+        display: none;
+    }
+
+    /* 2nd row */
+
+    .class-1 {
+        height: 290px;
+        margin-top: -89px;
+    }
+
+    .ora-1 h1 {
+        margin-top: -100px;
+    }
+
+    input#nop { 
+        padding: 18px 30px;
+    }
+
+    /* 3rd row */
+
+    .tera-1 h2 {
+        font-size: 44px;
+    }
+
+    .villa-1 {
+        width: auto;
+        border-right: none;
+        padding: 0px 99px;
+    }
+
+    .villa-2 {
+        width: auto;
+        border-right: none;
+    }
+
+    .villa-3 {
+      
+        width: auto;
+    }
+
+    /* 4th row */
+
+    .fite {
+        display: grid;
+    }
+
+    .vertical-1 h2 {
+        font-size: 40px;
+        width: auto;
+    }
+
+    .staionary {
+        display: none;
+    }
+
+    /* 5th row */
+
+    .fite-1 {
+        display: grid;
+    }
+
+    .p-1 {
+        width: auto;
+    }
+
+    .fite-2 {
+        display: grid;
+    }
+
+    /* 6th row */
+
+    .we-1 h2 {
+        font-size: 77px;
+        font-family: auto;
+    }
+
+    .we-1 {
+        top: 259px;
+    }
+
+    .we-2 i {
+        font-size: 20px;
+        border: 3px solid;
+        padding: 13px 16px;
+    }
+
+    .we-2 {
+        top: 164px;
+    }
+
+    .pugg-1 {
+        display: grid;
+    }
+
+    section {
+        display: none;
+    }
+
+    /* 7th row */
+
+    .nuteys {
+        text-align: center;
+    }
+
+    .para p {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    span i {
+        padding-left: 0px;
+    }
+
+    input#nop {
+        width: 91%;
+    }
+
+    /* rooms */
+
+
+    .def-1 {
+        margin-top: 300px;
+    }
+
+    .header-service-1 {
+        display: none;
+    }
+
+    .def-1 {
+        margin-top: 390px;
+    }
+    /* 2nd row */
+
+    .grass-1 {
+        height: 400px;
+    }
+
+    .hore-1 h2 {
+        font-size: 45px;
+       
+    }
+
+    .hore-2 {
+        display: grid;
+    }
+
+    .hore-2 {
+        padding-left: 0px;
+       
+    }
+
+    .sigma-1 {
+        height: 400px;
+       
+    }
+
+    ul.card_list-1 {
+        padding: 0 0px;
+    }
+
+    .smarter-time-1 {
+        display: grid;
+    }
+
+    .def-3 h2 {
+        font-size: 41px;
+    }
+
+    .def-4 {
+        display: grid;
+    }
+
+    .def-5 img {
+        width: 100%;
+        height: 263px;
+    }
+
+    .sigma-2 h2 {
+        font-size: 34px;
+        width: 100%;
+        padding-left: 0px;
+    }
+       
+    .pulling-1 h1 {
+        padding: 132px 0;
+        font-size: 57px;
+    }
+
+    .polo-2 h2 {
+        font-size: 40px;
+        line-height: 52px;
+    }
+
+    .pill-1 {
+        gap: 20px;
+        margin-top: 70px;
+        flex-wrap: wrap;
+    }
+
+    /* 3rd row */
+
+    .cici-1 h2 {
+        font-size: 46px;
+        line-height: 60px;
+    }
+
+    .cici-2 {
+        display: grid; 
+        gap: 24px;
+    }
+
+    .k-3 img {
+        width: 417px;
+        height: 420px;
+        object-fit: cover;
+    }
+
+
+    .k-2 {
+        display: grid;
+    }
+
+    .un-2 h2 {
+        font-size: 43px;
+        width: auto;
+    }
+
+    .un-2 p {
+        font-size: 19px;
+        width: auto;
+    }
+
+    /*  */
+
+    .kw-2 {
+        display: grid;
+    }
+
+    .unin-2 {
+        padding-left: inherit;
+    }
+
+    .unin-2 h2 {
+       
+        width: auto;
+    }
+
+    .unin-2 p {
+        width: auto;
+    }
+
+    .kw-3 img {
+        width: 407px;
+        height: 488px;
+        object-fit: cover;
+    }
+
+    /* blog */
+    
+
+    .grasses-2 {
+        height: 220px;
+    }
+
+    .pulling-1 h1 {
+        padding: 77px 0;
+    }
+
+    .hn-1 {
+        display: grid;
+    }
+
+    .ob-2 {
+        display: grid;
+    }
+
+    input#fast {
+        width: 100%;
+    }
+
+    input#slip {
+        width: 100%;
+    }
+
+    .highlighting-1 {
+        position: relative;
+        left: 0px;
+        margin-top: 18px;
+    }
+
+    img, svg {
+        height: 300px;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    textarea.ud {
+        width: 100%;
+    }
+
+    .forms-1 {
+        bottom: 200px;
+        right: 18px;
+    }
+
+    .yl-1 {
+        margin-top: -100px;
+    }
+
+    .yl-1 span {
+        padding: 0px 16px;
+    }
+
+    .notes-1:hover h3 {
+        width: 90%;
+    }
+
+    .ty-4 img {
+        width: 390px;
+    }
+
+    .w-2 {
+        display: grid;
+    }
+
+    img, svg {
+        height: 33px;
+    }
+
+    .w-2 {
+        gap: 33px;
+    }
+
+    .nawe {
+        width: 100%;
+        color: white;
+    }
+
+    /* contact */
+
+    .header-service-1 {
+        display: none;
+      }
+      
+      /* 2nd row */
+      
+      .grasses-2 {
+        height: 300px;
+      }
+      
+      .pulling-1 h1 {
+        padding: 126px 0;
+        font-size: 40px;
+      }
+      
+      /* 3rd row */
+      
+      .ob-3 h2 {
+        font-size: 48px;
+      }
+      
+      .ob-3 p {
+        font-size: 18px;
+      }
+      
+      input#fast {
+        width: 100%;
+      }
+      
+      input#slip {
+        width: 100%;
+      }
+      
+      textarea.ud {
+        width: 100%;
+      }
+      
+      .ty-4 img {
+        width: 390px;
+      }
+      
+      .w-2 {
+        display: grid;
+      }
+      
+      .w-2 {
+        gap: 40px;
+      }
+      
+      .fifa {
+        display: grid;
+      }
+      
+      .nawe {
+        width: auto;
+      }
+      
+      .second-row {
+        width: auto;
+      }
+      
+      .filter {
+        width: auto;
+        padding: 0 0px;
+      }
+      
+      .Map-location {
+        width: auto;
+      }
+
+      /*  */
+
+      .tens-1 {
+        display: grid;
+    }
+
+    .tens-2 img {
+        width: 396px;
+        height: 600px;
+    }
+
+    .form-1 {
+        bottom: 361px;
+    }
+
+
+    .tems-3 {
+        margin-top: -150px;
+    }
+
+    .tens-4 h2 {
+        font-size: 34px;
+        line-height: 56px;
+    }
+
+    .tense-2 {
+        display: grid;
+    }
+
+    .tense-3 {
+        margin-top: 40px;
+    }
+
+    .form-2 {
+        bottom: 324px;
+    }
+
+    .jet-3 h2 {
+        padding: 0px 0px;
+    }
+
+    .fet-1 {
+        position: absolute;
+    }
+
+    form.marker-1 span {
+        padding: 10px 11px;
+        position: relative;
+       
+    }
+
+    input#nop_1 {
+        padding: 10px 1px;
+        padding-right: 0px;
+        width: 235px;
+       
+    }
+
+    .text-2 {
+        display: grid;
+    }
+
+    .text-3 img {
+        width: 100%;
+    }
+
+    .store-1 h4 {
+        width: 373px;
+    }
+
+    .fifa {
+        display: grid;
+    }
+
+    .nawe {
+        width: auto;
+    }
+
+    .second-row {
+        width: auto;
+        margin-top: 40px;
+    }
+
+    .filter {
+        width: auto;
+        padding: 0 0px;
+        margin-top: 30px;
+    }
+
+    .Map-location {
+        width: auto;
+        margin-top: 33px;
+        padding: 0 30px;
+    }
+
+
+
+
+}
+
+
+
+
+
